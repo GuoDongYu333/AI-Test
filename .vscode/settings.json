@@ -1,0 +1,13 @@
+{
+  "typescript.tsc.autoDetect": "on",
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true
+  },
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/**": true,
+    "**/out/**": true
+  }
+}

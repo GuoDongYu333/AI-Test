@@ -1,0 +1,871 @@
+[2026-01-25T23:25:10.503+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:10.755+08:00] resizeImg done (Sharp), target size: 377x831, cost: 252ms
+[2026-01-25T23:25:16.024+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:16.206+08:00] resizeImg done (Sharp), target size: 377x831, cost: 182ms
+[2026-01-25T23:25:17.596+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:17.728+08:00] resizeImg done (Sharp), target size: 377x831, cost: 132ms
+[2026-01-25T23:25:20.445+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:20.491+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-25T23:25:23.534+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:23.604+08:00] resizeImg done (Sharp), target size: 377x831, cost: 70ms
+[2026-01-25T23:25:25.383+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:25.545+08:00] resizeImg done (Sharp), target size: 377x831, cost: 162ms
+[2026-01-25T23:25:30.375+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:30.552+08:00] resizeImg done (Sharp), target size: 377x831, cost: 177ms
+[2026-01-25T23:25:31.795+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:31.960+08:00] resizeImg done (Sharp), target size: 377x831, cost: 165ms
+[2026-01-25T23:25:34.918+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:34.966+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-25T23:25:36.824+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:37.000+08:00] resizeImg done (Sharp), target size: 377x831, cost: 176ms
+[2026-01-25T23:25:42.507+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:42.704+08:00] resizeImg done (Sharp), target size: 377x831, cost: 197ms
+[2026-01-25T23:25:48.305+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:48.489+08:00] resizeImg done (Sharp), target size: 377x831, cost: 184ms
+[2026-01-25T23:25:54.599+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:54.769+08:00] resizeImg done (Sharp), target size: 377x831, cost: 170ms
+[2026-01-25T23:25:59.602+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:25:59.770+08:00] resizeImg done (Sharp), target size: 377x831, cost: 168ms
+[2026-01-25T23:26:05.983+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:06.176+08:00] resizeImg done (Sharp), target size: 377x831, cost: 193ms
+[2026-01-25T23:26:07.616+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:07.757+08:00] resizeImg done (Sharp), target size: 377x831, cost: 141ms
+[2026-01-25T23:26:15.229+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:15.418+08:00] resizeImg done (Sharp), target size: 377x831, cost: 189ms
+[2026-01-25T23:26:20.216+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:20.350+08:00] resizeImg done (Sharp), target size: 377x831, cost: 134ms
+[2026-01-25T23:26:25.162+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:25.319+08:00] resizeImg done (Sharp), target size: 377x831, cost: 157ms
+[2026-01-25T23:26:27.109+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:27.276+08:00] resizeImg done (Sharp), target size: 377x831, cost: 167ms
+[2026-01-25T23:26:27.839+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:27.878+08:00] resizeImg done (Sharp), target size: 377x831, cost: 39ms
+[2026-01-25T23:26:32.316+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:32.360+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-25T23:26:33.832+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:33.879+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-25T23:26:39.002+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:39.045+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-25T23:26:40.552+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:40.632+08:00] resizeImg done (Sharp), target size: 377x831, cost: 80ms
+[2026-01-25T23:26:45.554+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:45.620+08:00] resizeImg done (Sharp), target size: 377x831, cost: 66ms
+[2026-01-25T23:26:47.717+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:47.776+08:00] resizeImg done (Sharp), target size: 377x831, cost: 59ms
+[2026-01-25T23:26:58.217+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:26:58.265+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-25T23:27:00.969+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:27:01.028+08:00] resizeImg done (Sharp), target size: 377x831, cost: 59ms
+[2026-01-25T23:27:01.780+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:27:01.856+08:00] resizeImg done (Sharp), target size: 377x831, cost: 76ms
+[2026-01-25T23:27:24.164+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:27:24.414+08:00] resizeImg done (Sharp), target size: 377x831, cost: 251ms
+[2026-01-25T23:27:28.303+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:27:28.426+08:00] Sharp failed, falling back to Photon: Error: pngload_buffer: libspng read error
+    at Sharp.toBuffer (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/node_modules/sharp/lib/output.js:163:17)
+    at resizeAndConvertImgBuffer (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/node_modules/@midscene/shared/dist/lib/img/transform.js:90:12)
+    at resizeImgBase64 (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/node_modules/@midscene/shared/dist/lib/img/transform.js:132:32)
+    at AndroidAgent.getUIContext (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/node_modules/@midscene/core/src/agent/agent.ts:459:29)
+    at TaskRunner.getUiContext (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/node_modules/@midscene/core/src/task-runner.ts:94:25)
+    at TaskRunner.captureScreenshot (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/node_modules/@midscene/core/src/task-runner.ts:112:25)
+    at TaskRunner.flush (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/node_modules/@midscene/core/src/task-runner.ts:311:30)
+    at TaskExecutor.runAction (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/node_modules/@midscene/core/src/agent/tasks.ts:287:22)
+    at runAiAct (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/node_modules/@midscene/core/src/agent/agent.ts:933:40)
+    at AndroidAgent.aiAct (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/node_modules/@midscene/core/src/agent/agent.ts:970:12)
+    at run (/Users/guodongyu/person-code/ai-test-demo/runtime_modules/.compiled-tests/course-download-guidance.e2e.js:38:5)
+[2026-01-25T23:27:53.733+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:27:53.984+08:00] resizeImg done (Sharp), target size: 377x831, cost: 251ms
+[2026-01-25T23:28:03.483+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:03.677+08:00] resizeImg done (Sharp), target size: 377x831, cost: 194ms
+[2026-01-25T23:28:05.197+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:05.353+08:00] resizeImg done (Sharp), target size: 377x831, cost: 156ms
+[2026-01-25T23:28:11.305+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:11.356+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-25T23:28:12.654+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:12.717+08:00] resizeImg done (Sharp), target size: 377x831, cost: 63ms
+[2026-01-25T23:28:17.259+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:17.317+08:00] resizeImg done (Sharp), target size: 377x831, cost: 58ms
+[2026-01-25T23:28:18.515+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:18.583+08:00] resizeImg done (Sharp), target size: 377x831, cost: 68ms
+[2026-01-25T23:28:24.595+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:24.651+08:00] resizeImg done (Sharp), target size: 377x831, cost: 56ms
+[2026-01-25T23:28:25.914+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:25.958+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-25T23:28:30.619+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:30.663+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-25T23:28:31.954+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:32.041+08:00] resizeImg done (Sharp), target size: 377x831, cost: 87ms
+[2026-01-25T23:28:37.384+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:37.436+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-25T23:28:38.823+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:38.858+08:00] resizeImg done (Sharp), target size: 377x831, cost: 35ms
+[2026-01-25T23:28:44.013+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:44.084+08:00] resizeImg done (Sharp), target size: 377x831, cost: 71ms
+[2026-01-25T23:28:45.458+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:45.546+08:00] resizeImg done (Sharp), target size: 377x831, cost: 88ms
+[2026-01-25T23:28:50.473+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:50.556+08:00] resizeImg done (Sharp), target size: 377x831, cost: 83ms
+[2026-01-25T23:28:52.027+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:52.090+08:00] resizeImg done (Sharp), target size: 377x831, cost: 63ms
+[2026-01-25T23:28:57.770+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:57.833+08:00] resizeImg done (Sharp), target size: 377x831, cost: 63ms
+[2026-01-25T23:28:59.303+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:28:59.358+08:00] resizeImg done (Sharp), target size: 377x831, cost: 55ms
+[2026-01-25T23:29:03.987+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:04.043+08:00] resizeImg done (Sharp), target size: 377x831, cost: 56ms
+[2026-01-25T23:29:05.164+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:05.223+08:00] resizeImg done (Sharp), target size: 377x831, cost: 59ms
+[2026-01-25T23:29:08.844+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:08.931+08:00] resizeImg done (Sharp), target size: 377x831, cost: 87ms
+[2026-01-25T23:29:13.658+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:13.726+08:00] resizeImg done (Sharp), target size: 377x831, cost: 68ms
+[2026-01-25T23:29:15.256+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:15.311+08:00] resizeImg done (Sharp), target size: 377x831, cost: 55ms
+[2026-01-25T23:29:22.078+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:22.135+08:00] resizeImg done (Sharp), target size: 377x831, cost: 57ms
+[2026-01-25T23:29:23.819+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:23.873+08:00] resizeImg done (Sharp), target size: 377x831, cost: 54ms
+[2026-01-25T23:29:32.610+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:32.730+08:00] resizeImg done (Sharp), target size: 377x831, cost: 120ms
+[2026-01-25T23:29:34.455+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:34.505+08:00] resizeImg done (Sharp), target size: 377x831, cost: 50ms
+[2026-01-25T23:29:41.382+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:41.459+08:00] resizeImg done (Sharp), target size: 377x831, cost: 77ms
+[2026-01-25T23:29:43.055+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:43.107+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-25T23:29:55.168+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:55.236+08:00] resizeImg done (Sharp), target size: 377x831, cost: 68ms
+[2026-01-25T23:29:57.288+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:57.392+08:00] resizeImg done (Sharp), target size: 377x831, cost: 104ms
+[2026-01-25T23:29:58.785+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:29:58.851+08:00] resizeImg done (Sharp), target size: 377x831, cost: 66ms
+[2026-01-25T23:30:03.172+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:03.238+08:00] resizeImg done (Sharp), target size: 377x831, cost: 66ms
+[2026-01-25T23:30:05.104+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:05.210+08:00] resizeImg done (Sharp), target size: 377x831, cost: 106ms
+[2026-01-25T23:30:09.633+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:09.735+08:00] resizeImg done (Sharp), target size: 377x831, cost: 102ms
+[2026-01-25T23:30:10.221+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:10.275+08:00] resizeImg done (Sharp), target size: 377x831, cost: 54ms
+[2026-01-25T23:30:13.344+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:13.400+08:00] resizeImg done (Sharp), target size: 377x831, cost: 56ms
+[2026-01-25T23:30:14.304+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:14.359+08:00] resizeImg done (Sharp), target size: 377x831, cost: 55ms
+[2026-01-25T23:30:17.831+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:17.907+08:00] resizeImg done (Sharp), target size: 377x831, cost: 76ms
+[2026-01-25T23:30:19.618+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:19.706+08:00] resizeImg done (Sharp), target size: 377x831, cost: 88ms
+[2026-01-25T23:30:28.576+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:28.628+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-25T23:30:32.718+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:32.767+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-25T23:30:34.587+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:34.643+08:00] resizeImg done (Sharp), target size: 377x831, cost: 56ms
+[2026-01-25T23:30:35.477+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:35.535+08:00] resizeImg done (Sharp), target size: 377x831, cost: 58ms
+[2026-01-25T23:30:40.571+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:40.625+08:00] resizeImg done (Sharp), target size: 377x831, cost: 54ms
+[2026-01-25T23:30:42.465+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:42.529+08:00] resizeImg done (Sharp), target size: 377x831, cost: 64ms
+[2026-01-25T23:30:43.392+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:43.479+08:00] resizeImg done (Sharp), target size: 377x831, cost: 87ms
+[2026-01-25T23:30:50.022+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:50.073+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-25T23:30:52.702+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:52.749+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-25T23:30:53.677+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:53.740+08:00] resizeImg done (Sharp), target size: 377x831, cost: 63ms
+[2026-01-25T23:30:59.699+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:30:59.755+08:00] resizeImg done (Sharp), target size: 377x831, cost: 56ms
+[2026-01-25T23:31:01.305+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:01.386+08:00] resizeImg done (Sharp), target size: 377x831, cost: 81ms
+[2026-01-25T23:31:02.346+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:02.403+08:00] resizeImg done (Sharp), target size: 377x831, cost: 57ms
+[2026-01-25T23:31:07.382+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:07.459+08:00] resizeImg done (Sharp), target size: 377x831, cost: 77ms
+[2026-01-25T23:31:10.057+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:10.224+08:00] resizeImg done (Sharp), target size: 377x831, cost: 166ms
+[2026-01-25T23:31:10.943+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:11.008+08:00] resizeImg done (Sharp), target size: 377x831, cost: 65ms
+[2026-01-25T23:31:18.089+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:18.142+08:00] resizeImg done (Sharp), target size: 377x831, cost: 53ms
+[2026-01-25T23:31:19.951+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:20.008+08:00] resizeImg done (Sharp), target size: 377x831, cost: 57ms
+[2026-01-25T23:31:21.113+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:21.170+08:00] resizeImg done (Sharp), target size: 377x831, cost: 57ms
+[2026-01-25T23:31:26.953+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:27.022+08:00] resizeImg done (Sharp), target size: 377x831, cost: 69ms
+[2026-01-25T23:31:29.244+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:29.305+08:00] resizeImg done (Sharp), target size: 377x831, cost: 61ms
+[2026-01-25T23:31:35.391+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:35.463+08:00] resizeImg done (Sharp), target size: 377x831, cost: 72ms
+[2026-01-25T23:31:37.978+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:38.052+08:00] resizeImg done (Sharp), target size: 377x831, cost: 74ms
+[2026-01-25T23:31:45.910+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:46.004+08:00] resizeImg done (Sharp), target size: 377x831, cost: 94ms
+[2026-01-25T23:31:50.512+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:50.682+08:00] resizeImg done (Sharp), target size: 377x831, cost: 170ms
+[2026-01-25T23:31:52.275+08:00] resizeImg start, target size: 377x831
+[2026-01-25T23:31:52.362+08:00] resizeImg done (Sharp), target size: 377x831, cost: 87ms
+[2026-01-26T10:54:26.937+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:54:27.070+08:00] resizeImg done (Sharp), target size: 377x831, cost: 133ms
+[2026-01-26T10:54:32.384+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:54:32.486+08:00] resizeImg done (Sharp), target size: 377x831, cost: 102ms
+[2026-01-26T10:54:34.643+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:54:34.744+08:00] resizeImg done (Sharp), target size: 377x831, cost: 101ms
+[2026-01-26T10:54:39.700+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:54:39.736+08:00] resizeImg done (Sharp), target size: 377x831, cost: 36ms
+[2026-01-26T10:54:40.479+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:54:40.522+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T10:54:45.745+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:54:45.782+08:00] resizeImg done (Sharp), target size: 377x831, cost: 37ms
+[2026-01-26T10:54:46.887+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:54:46.925+08:00] resizeImg done (Sharp), target size: 377x831, cost: 38ms
+[2026-01-26T10:54:51.298+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:54:51.335+08:00] resizeImg done (Sharp), target size: 377x831, cost: 37ms
+[2026-01-26T10:54:57.302+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:54:57.346+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-26T10:54:58.550+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:54:58.593+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T10:55:04.250+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:04.292+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T10:55:05.146+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:05.182+08:00] resizeImg done (Sharp), target size: 377x831, cost: 36ms
+[2026-01-26T10:55:09.632+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:09.674+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T10:55:11.552+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:11.601+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-26T10:55:18.077+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:18.125+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T10:55:19.900+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:19.937+08:00] resizeImg done (Sharp), target size: 377x831, cost: 37ms
+[2026-01-26T10:55:25.609+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:25.651+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T10:55:30.743+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:30.785+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T10:55:32.072+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:32.113+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T10:55:38.301+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:38.347+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T10:55:39.504+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:39.545+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T10:55:44.617+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:44.663+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T10:55:45.858+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:45.906+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T10:55:51.346+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:51.393+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T10:55:52.839+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:55:52.886+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T10:56:02.204+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:02.250+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T10:56:03.557+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:03.605+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T10:56:13.451+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:13.503+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-26T10:56:14.884+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:14.934+08:00] resizeImg done (Sharp), target size: 377x831, cost: 50ms
+[2026-01-26T10:56:23.677+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:23.719+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T10:56:25.048+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:25.091+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T10:56:35.827+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:35.868+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T10:56:37.088+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:37.136+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T10:56:43.166+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:43.208+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T10:56:44.364+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:44.413+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-26T10:56:50.623+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:50.672+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-26T10:56:51.891+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:51.932+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T10:56:57.337+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:57.377+08:00] resizeImg done (Sharp), target size: 377x831, cost: 40ms
+[2026-01-26T10:56:58.757+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:56:58.798+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T10:57:05.452+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:57:05.498+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T10:57:06.809+08:00] resizeImg start, target size: 377x831
+[2026-01-26T10:57:06.858+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-26T14:55:50.548+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:55:50.677+08:00] resizeImg done (Sharp), target size: 377x831, cost: 129ms
+[2026-01-26T14:55:57.001+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:55:57.099+08:00] resizeImg done (Sharp), target size: 377x831, cost: 98ms
+[2026-01-26T14:55:59.799+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:55:59.887+08:00] resizeImg done (Sharp), target size: 377x831, cost: 88ms
+[2026-01-26T14:56:04.732+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:04.822+08:00] resizeImg done (Sharp), target size: 377x831, cost: 90ms
+[2026-01-26T14:56:07.436+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:07.515+08:00] resizeImg done (Sharp), target size: 377x831, cost: 79ms
+[2026-01-26T14:56:14.170+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:14.258+08:00] resizeImg done (Sharp), target size: 377x831, cost: 88ms
+[2026-01-26T14:56:18.245+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:18.333+08:00] resizeImg done (Sharp), target size: 377x831, cost: 88ms
+[2026-01-26T14:56:23.412+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:23.498+08:00] resizeImg done (Sharp), target size: 377x831, cost: 86ms
+[2026-01-26T14:56:24.716+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:24.803+08:00] resizeImg done (Sharp), target size: 377x831, cost: 87ms
+[2026-01-26T14:56:29.656+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:29.754+08:00] resizeImg done (Sharp), target size: 377x831, cost: 98ms
+[2026-01-26T14:56:33.876+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:33.964+08:00] resizeImg done (Sharp), target size: 377x831, cost: 88ms
+[2026-01-26T14:56:41.152+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:41.240+08:00] resizeImg done (Sharp), target size: 377x831, cost: 88ms
+[2026-01-26T14:56:42.605+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:42.678+08:00] resizeImg done (Sharp), target size: 377x831, cost: 73ms
+[2026-01-26T14:56:49.477+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:49.570+08:00] resizeImg done (Sharp), target size: 377x831, cost: 93ms
+[2026-01-26T14:56:50.983+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:56:51.076+08:00] resizeImg done (Sharp), target size: 377x831, cost: 93ms
+[2026-01-26T14:57:02.868+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:02.953+08:00] resizeImg done (Sharp), target size: 377x831, cost: 85ms
+[2026-01-26T14:57:04.168+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:04.257+08:00] resizeImg done (Sharp), target size: 377x831, cost: 89ms
+[2026-01-26T14:57:11.592+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:11.687+08:00] resizeImg done (Sharp), target size: 377x831, cost: 95ms
+[2026-01-26T14:57:13.406+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:13.494+08:00] resizeImg done (Sharp), target size: 377x831, cost: 88ms
+[2026-01-26T14:57:20.832+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:20.872+08:00] resizeImg done (Sharp), target size: 377x831, cost: 40ms
+[2026-01-26T14:57:22.982+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:23.084+08:00] resizeImg done (Sharp), target size: 377x831, cost: 102ms
+[2026-01-26T14:57:30.075+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:30.173+08:00] resizeImg done (Sharp), target size: 377x831, cost: 98ms
+[2026-01-26T14:57:31.709+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:31.788+08:00] resizeImg done (Sharp), target size: 377x831, cost: 79ms
+[2026-01-26T14:57:37.218+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:37.310+08:00] resizeImg done (Sharp), target size: 377x831, cost: 92ms
+[2026-01-26T14:57:38.459+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:38.550+08:00] resizeImg done (Sharp), target size: 377x831, cost: 91ms
+[2026-01-26T14:57:42.221+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:42.311+08:00] resizeImg done (Sharp), target size: 377x831, cost: 90ms
+[2026-01-26T14:57:48.187+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:48.254+08:00] resizeImg done (Sharp), target size: 377x831, cost: 67ms
+[2026-01-26T14:57:49.958+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:50.047+08:00] resizeImg done (Sharp), target size: 377x831, cost: 89ms
+[2026-01-26T14:57:53.561+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:53.600+08:00] resizeImg done (Sharp), target size: 377x831, cost: 39ms
+[2026-01-26T14:57:54.848+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:54.879+08:00] resizeImg done (Sharp), target size: 377x831, cost: 31ms
+[2026-01-26T14:57:59.707+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:57:59.744+08:00] resizeImg done (Sharp), target size: 377x831, cost: 37ms
+[2026-01-26T14:58:01.364+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:58:01.391+08:00] resizeImg done (Sharp), target size: 377x831, cost: 27ms
+[2026-01-26T14:58:06.051+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:58:06.079+08:00] resizeImg done (Sharp), target size: 377x831, cost: 28ms
+[2026-01-26T14:58:07.469+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:58:07.493+08:00] resizeImg done (Sharp), target size: 377x831, cost: 24ms
+[2026-01-26T14:58:12.562+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:58:12.585+08:00] resizeImg done (Sharp), target size: 377x831, cost: 23ms
+[2026-01-26T14:58:15.021+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:58:15.109+08:00] resizeImg done (Sharp), target size: 377x831, cost: 88ms
+[2026-01-26T14:58:21.684+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:58:21.768+08:00] resizeImg done (Sharp), target size: 377x831, cost: 84ms
+[2026-01-26T14:58:23.666+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:58:23.761+08:00] resizeImg done (Sharp), target size: 377x831, cost: 95ms
+[2026-01-26T14:58:32.221+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:58:32.323+08:00] resizeImg done (Sharp), target size: 377x831, cost: 102ms
+[2026-01-26T14:58:34.143+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:58:34.243+08:00] resizeImg done (Sharp), target size: 377x831, cost: 100ms
+[2026-01-26T14:58:42.333+08:00] resizeImg start, target size: 377x831
+[2026-01-26T14:58:42.435+08:00] resizeImg done (Sharp), target size: 377x831, cost: 102ms
+[2026-01-26T16:13:04.585+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:04.700+08:00] resizeImg done (Sharp), target size: 377x831, cost: 115ms
+[2026-01-26T16:13:09.683+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:09.785+08:00] resizeImg done (Sharp), target size: 377x831, cost: 102ms
+[2026-01-26T16:13:15.895+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:15.935+08:00] resizeImg done (Sharp), target size: 377x831, cost: 40ms
+[2026-01-26T16:13:20.597+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:20.638+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T16:13:21.593+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:21.633+08:00] resizeImg done (Sharp), target size: 377x831, cost: 40ms
+[2026-01-26T16:13:25.098+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:25.139+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T16:13:30.185+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:30.227+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:13:31.288+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:31.329+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T16:13:36.463+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:36.505+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:13:37.657+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:37.699+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T16:13:55.601+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:55.653+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-26T16:13:57.034+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:13:57.085+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-26T16:14:04.249+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:04.300+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-26T16:14:05.544+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:05.593+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-26T16:14:13.136+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:13.178+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:14:14.463+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:14.507+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-26T16:14:20.209+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:20.251+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:14:21.367+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:21.409+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:14:41.532+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:41.574+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:14:43.045+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:43.087+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:14:51.301+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:51.344+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T16:14:52.767+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:52.810+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T16:14:59.922+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:14:59.973+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-26T16:15:01.597+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:01.652+08:00] resizeImg done (Sharp), target size: 377x831, cost: 55ms
+[2026-01-26T16:15:09.132+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:09.184+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-26T16:15:10.388+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:10.432+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-26T16:15:15.909+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:15.959+08:00] resizeImg done (Sharp), target size: 377x831, cost: 50ms
+[2026-01-26T16:15:17.308+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:17.360+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-26T16:15:24.873+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:24.915+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:15:26.225+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:26.269+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-26T16:15:35.126+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:35.170+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-26T16:15:39.851+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:39.893+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:15:47.774+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:47.816+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:15:49.182+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:49.223+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T16:15:57.802+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:57.853+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-26T16:15:59.226+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:15:59.272+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T16:16:12.804+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:16:12.876+08:00] resizeImg done (Sharp), target size: 377x831, cost: 72ms
+[2026-01-26T16:16:14.807+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:16:14.875+08:00] resizeImg done (Sharp), target size: 377x831, cost: 68ms
+[2026-01-26T16:16:22.315+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:16:22.383+08:00] resizeImg done (Sharp), target size: 377x831, cost: 68ms
+[2026-01-26T16:16:24.272+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:16:24.340+08:00] resizeImg done (Sharp), target size: 377x831, cost: 68ms
+[2026-01-26T16:16:29.853+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:16:29.921+08:00] resizeImg done (Sharp), target size: 377x831, cost: 68ms
+[2026-01-26T16:16:38.145+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:16:38.215+08:00] resizeImg done (Sharp), target size: 377x831, cost: 70ms
+[2026-01-26T16:16:39.756+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:16:39.802+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T16:16:49.193+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:16:49.247+08:00] resizeImg done (Sharp), target size: 377x831, cost: 54ms
+[2026-01-26T16:16:51.166+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:16:51.210+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-26T16:16:58.942+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:16:58.993+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-26T16:17:00.376+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:00.419+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T16:17:07.277+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:07.327+08:00] resizeImg done (Sharp), target size: 377x831, cost: 50ms
+[2026-01-26T16:17:08.642+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:08.689+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:17:17.053+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:17.100+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:17:18.454+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:18.501+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:17:31.599+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:31.646+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:17:33.036+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:33.082+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T16:17:43.149+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:43.197+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:17:44.663+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:44.710+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:17:56.870+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:56.918+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:17:58.394+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:17:58.441+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:18:08.958+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:18:09.006+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:18:10.311+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:18:10.357+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T16:18:14.129+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:18:14.177+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:18:14.572+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:18:14.619+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:29:21.599+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:21.710+08:00] resizeImg done (Sharp), target size: 377x831, cost: 111ms
+[2026-01-26T16:29:27.128+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:27.229+08:00] resizeImg done (Sharp), target size: 377x831, cost: 101ms
+[2026-01-26T16:29:30.184+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:30.285+08:00] resizeImg done (Sharp), target size: 377x831, cost: 101ms
+[2026-01-26T16:29:35.167+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:35.217+08:00] resizeImg done (Sharp), target size: 377x831, cost: 50ms
+[2026-01-26T16:29:36.463+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:36.510+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:29:40.807+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:40.849+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:29:41.855+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:41.896+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T16:29:46.450+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:46.492+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:29:52.120+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:52.163+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T16:29:53.358+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:53.406+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:29:59.382+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:29:59.431+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-26T16:30:00.608+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:00.650+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:30:06.549+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:06.592+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T16:30:08.074+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:08.116+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:30:14.716+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:14.762+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T16:30:15.878+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:15.917+08:00] resizeImg done (Sharp), target size: 377x831, cost: 39ms
+[2026-01-26T16:30:23.500+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:23.550+08:00] resizeImg done (Sharp), target size: 377x831, cost: 50ms
+[2026-01-26T16:30:24.832+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:24.885+08:00] resizeImg done (Sharp), target size: 377x831, cost: 53ms
+[2026-01-26T16:30:31.320+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:31.371+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-26T16:30:32.738+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:32.789+08:00] resizeImg done (Sharp), target size: 377x831, cost: 50ms
+[2026-01-26T16:30:40.906+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:40.957+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-26T16:30:42.149+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:42.196+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:30:49.033+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:49.080+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:30:50.711+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:30:50.758+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:31:00.130+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:00.178+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:31:01.391+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:01.439+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:31:07.363+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:07.411+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:31:08.476+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:08.523+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:31:14.087+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:14.134+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:31:20.491+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:20.538+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:31:21.949+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:21.996+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:31:28.757+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:28.806+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-26T16:31:30.064+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:30.116+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-26T16:31:34.838+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:34.886+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:31:42.766+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:42.818+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-26T16:31:44.230+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:44.282+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-26T16:31:51.833+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:51.886+08:00] resizeImg done (Sharp), target size: 377x831, cost: 53ms
+[2026-01-26T16:31:53.329+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:53.371+08:00] resizeImg done (Sharp), target size: 377x831, cost: 42ms
+[2026-01-26T16:31:59.058+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:31:59.105+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:32:00.399+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:00.443+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-26T16:32:09.683+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:09.729+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T16:32:11.258+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:11.304+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T16:32:19.445+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:19.493+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:32:20.886+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:20.932+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T16:32:30.788+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:30.836+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T16:32:32.227+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:32.274+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:32:41.798+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:41.845+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:32:43.214+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:43.261+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:32:52.755+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:52.802+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:32:54.176+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:32:54.223+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:33:04.216+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:33:04.263+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:33:05.800+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:33:05.847+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T16:33:19.742+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:33:19.839+08:00] resizeImg done (Sharp), target size: 377x831, cost: 97ms
+[2026-01-26T16:33:27.645+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:33:27.745+08:00] resizeImg done (Sharp), target size: 377x831, cost: 100ms
+[2026-01-26T16:33:29.518+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:33:29.617+08:00] resizeImg done (Sharp), target size: 377x831, cost: 99ms
+[2026-01-26T16:33:38.584+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:33:38.684+08:00] resizeImg done (Sharp), target size: 377x831, cost: 100ms
+[2026-01-26T16:33:40.506+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:33:40.591+08:00] resizeImg done (Sharp), target size: 377x831, cost: 85ms
+[2026-01-26T16:33:47.887+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:33:47.930+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T16:33:49.704+08:00] resizeImg start, target size: 377x831
+[2026-01-26T16:33:49.751+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T17:41:33.217+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:41:33.327+08:00] resizeImg done (Sharp), target size: 377x831, cost: 110ms
+[2026-01-26T17:41:41.227+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:41:41.337+08:00] resizeImg done (Sharp), target size: 377x831, cost: 110ms
+[2026-01-26T17:41:44.754+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:41:44.837+08:00] resizeImg done (Sharp), target size: 377x831, cost: 83ms
+[2026-01-26T17:41:48.902+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:41:48.951+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-26T17:41:49.855+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:41:49.904+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-26T17:41:53.457+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:41:53.507+08:00] resizeImg done (Sharp), target size: 377x831, cost: 50ms
+[2026-01-26T17:42:05.094+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:42:05.145+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-26T17:42:08.492+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:42:08.539+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T17:42:29.193+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:42:29.298+08:00] resizeImg done (Sharp), target size: 377x831, cost: 105ms
+[2026-01-26T17:42:32.872+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:42:32.953+08:00] resizeImg done (Sharp), target size: 377x831, cost: 81ms
+[2026-01-26T17:43:19.311+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:43:19.355+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-26T17:43:20.803+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:43:20.892+08:00] resizeImg done (Sharp), target size: 377x831, cost: 89ms
+[2026-01-26T17:43:42.276+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:43:42.325+08:00] resizeImg done (Sharp), target size: 377x831, cost: 49ms
+[2026-01-26T17:43:46.685+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:43:46.736+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-26T17:43:51.441+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:43:51.484+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T17:44:02.115+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:44:02.159+08:00] resizeImg done (Sharp), target size: 377x831, cost: 44ms
+[2026-01-26T17:44:25.622+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:44:25.665+08:00] resizeImg done (Sharp), target size: 377x831, cost: 43ms
+[2026-01-26T17:44:29.541+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:44:29.582+08:00] resizeImg done (Sharp), target size: 377x831, cost: 41ms
+[2026-01-26T17:44:34.761+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:44:34.812+08:00] resizeImg done (Sharp), target size: 377x831, cost: 51ms
+[2026-01-26T17:44:38.602+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:44:38.656+08:00] resizeImg done (Sharp), target size: 377x831, cost: 54ms
+[2026-01-26T17:44:49.994+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:44:50.040+08:00] resizeImg done (Sharp), target size: 377x831, cost: 46ms
+[2026-01-26T17:44:53.655+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:44:53.702+08:00] resizeImg done (Sharp), target size: 377x831, cost: 47ms
+[2026-01-26T17:45:03.017+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:45:03.065+08:00] resizeImg done (Sharp), target size: 377x831, cost: 48ms
+[2026-01-26T17:45:04.266+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:45:04.321+08:00] resizeImg done (Sharp), target size: 377x831, cost: 55ms
+[2026-01-26T17:45:10.457+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:45:10.509+08:00] resizeImg done (Sharp), target size: 377x831, cost: 52ms
+[2026-01-26T17:45:15.102+08:00] resizeImg start, target size: 377x831
+[2026-01-26T17:45:15.152+08:00] resizeImg done (Sharp), target size: 377x831, cost: 50ms
+[2026-01-29T10:59:00.796+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:00.891+08:00] resizeImg done (Sharp), target size: 360x780, cost: 95ms
+[2026-01-29T10:59:09.900+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:09.957+08:00] resizeImg done (Sharp), target size: 360x780, cost: 57ms
+[2026-01-29T10:59:11.689+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:11.726+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T10:59:16.628+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:16.666+08:00] resizeImg done (Sharp), target size: 360x780, cost: 38ms
+[2026-01-29T10:59:17.565+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:17.602+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T10:59:20.023+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:20.062+08:00] resizeImg done (Sharp), target size: 360x780, cost: 39ms
+[2026-01-29T10:59:24.239+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:24.276+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T10:59:29.036+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:29.080+08:00] resizeImg done (Sharp), target size: 360x780, cost: 44ms
+[2026-01-29T10:59:33.548+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:33.593+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T10:59:37.386+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:37.432+08:00] resizeImg done (Sharp), target size: 360x780, cost: 46ms
+[2026-01-29T10:59:43.023+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:43.057+08:00] resizeImg done (Sharp), target size: 360x780, cost: 34ms
+[2026-01-29T10:59:49.955+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:49.999+08:00] resizeImg done (Sharp), target size: 360x780, cost: 44ms
+[2026-01-29T10:59:55.541+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:55.586+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T10:59:56.784+08:00] resizeImg start, target size: 360x780
+[2026-01-29T10:59:56.828+08:00] resizeImg done (Sharp), target size: 360x780, cost: 44ms
+[2026-01-29T11:00:02.421+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:02.466+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T11:00:08.035+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:08.079+08:00] resizeImg done (Sharp), target size: 360x780, cost: 44ms
+[2026-01-29T11:00:11.798+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:11.836+08:00] resizeImg done (Sharp), target size: 360x780, cost: 38ms
+[2026-01-29T11:00:16.733+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:16.777+08:00] resizeImg done (Sharp), target size: 360x780, cost: 44ms
+[2026-01-29T11:00:20.951+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:20.997+08:00] resizeImg done (Sharp), target size: 360x780, cost: 46ms
+[2026-01-29T11:00:25.022+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:25.064+08:00] resizeImg done (Sharp), target size: 360x780, cost: 42ms
+[2026-01-29T11:00:29.203+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:29.248+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T11:00:34.891+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:34.936+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T11:00:38.015+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:38.060+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T11:00:43.263+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:43.304+08:00] resizeImg done (Sharp), target size: 360x780, cost: 41ms
+[2026-01-29T11:00:50.856+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:50.900+08:00] resizeImg done (Sharp), target size: 360x780, cost: 44ms
+[2026-01-29T11:00:56.127+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:56.178+08:00] resizeImg done (Sharp), target size: 360x780, cost: 51ms
+[2026-01-29T11:00:59.855+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:00:59.903+08:00] resizeImg done (Sharp), target size: 360x780, cost: 48ms
+[2026-01-29T11:01:05.071+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:01:05.116+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T11:01:08.651+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:01:08.698+08:00] resizeImg done (Sharp), target size: 360x780, cost: 47ms
+[2026-01-29T11:01:15.052+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:01:15.099+08:00] resizeImg done (Sharp), target size: 360x780, cost: 47ms
+[2026-01-29T11:01:19.328+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:01:19.375+08:00] resizeImg done (Sharp), target size: 360x780, cost: 47ms
+[2026-01-29T11:01:25.016+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:01:25.064+08:00] resizeImg done (Sharp), target size: 360x780, cost: 48ms
+[2026-01-29T11:01:28.449+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:01:28.490+08:00] resizeImg done (Sharp), target size: 360x780, cost: 41ms
+[2026-01-29T11:01:35.488+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:01:35.526+08:00] resizeImg done (Sharp), target size: 360x780, cost: 38ms
+[2026-01-29T11:01:41.864+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:01:41.909+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T11:01:42.637+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:01:42.683+08:00] resizeImg done (Sharp), target size: 360x780, cost: 46ms
+[2026-01-29T11:01:53.784+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:01:53.828+08:00] resizeImg done (Sharp), target size: 360x780, cost: 44ms
+[2026-01-29T11:02:02.143+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:02:02.189+08:00] resizeImg done (Sharp), target size: 360x780, cost: 46ms
+[2026-01-29T11:02:08.319+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:02:08.364+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T11:02:14.635+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:02:14.681+08:00] resizeImg done (Sharp), target size: 360x780, cost: 46ms
+[2026-01-29T11:02:20.658+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:02:20.704+08:00] resizeImg done (Sharp), target size: 360x780, cost: 46ms
+[2026-01-29T11:02:24.912+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:02:24.960+08:00] resizeImg done (Sharp), target size: 360x780, cost: 48ms
+[2026-01-29T11:02:30.656+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:02:30.704+08:00] resizeImg done (Sharp), target size: 360x780, cost: 48ms
+[2026-01-29T11:02:40.508+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:02:40.555+08:00] resizeImg done (Sharp), target size: 360x780, cost: 47ms
+[2026-01-29T11:02:46.215+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:02:46.264+08:00] resizeImg done (Sharp), target size: 360x780, cost: 49ms
+[2026-01-29T11:02:50.332+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:02:50.378+08:00] resizeImg done (Sharp), target size: 360x780, cost: 46ms
+[2026-01-29T11:02:59.072+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:02:59.124+08:00] resizeImg done (Sharp), target size: 360x780, cost: 52ms
+[2026-01-29T11:03:03.077+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:03:03.127+08:00] resizeImg done (Sharp), target size: 360x780, cost: 50ms
+[2026-01-29T11:03:08.351+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:03:08.400+08:00] resizeImg done (Sharp), target size: 360x780, cost: 49ms
+[2026-01-29T11:03:12.191+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:03:12.243+08:00] resizeImg done (Sharp), target size: 360x780, cost: 52ms
+[2026-01-29T11:03:17.675+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:03:17.721+08:00] resizeImg done (Sharp), target size: 360x780, cost: 46ms
+[2026-01-29T11:03:19.057+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:03:19.105+08:00] resizeImg done (Sharp), target size: 360x780, cost: 48ms
+[2026-01-29T11:03:19.877+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:03:19.924+08:00] resizeImg done (Sharp), target size: 360x780, cost: 47ms
+[2026-01-29T11:03:20.531+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:03:20.578+08:00] resizeImg done (Sharp), target size: 360x780, cost: 47ms
+[2026-01-29T11:49:31.109+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:49:31.229+08:00] resizeImg done (Sharp), target size: 360x780, cost: 120ms
+[2026-01-29T11:49:37.553+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:49:37.593+08:00] resizeImg done (Sharp), target size: 360x780, cost: 40ms
+[2026-01-29T11:49:40.839+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:49:40.885+08:00] resizeImg done (Sharp), target size: 360x780, cost: 46ms
+[2026-01-29T11:49:45.402+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:49:45.447+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T11:49:47.296+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:49:47.355+08:00] resizeImg done (Sharp), target size: 360x780, cost: 59ms
+[2026-01-29T11:49:52.166+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:49:52.221+08:00] resizeImg done (Sharp), target size: 360x780, cost: 54ms
+[2026-01-29T11:49:56.181+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:49:56.223+08:00] resizeImg done (Sharp), target size: 360x780, cost: 42ms
+[2026-01-29T11:50:01.062+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:01.107+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T11:50:03.002+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:03.059+08:00] resizeImg done (Sharp), target size: 360x780, cost: 56ms
+[2026-01-29T11:50:08.771+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:08.826+08:00] resizeImg done (Sharp), target size: 360x780, cost: 55ms
+[2026-01-29T11:50:12.235+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:12.291+08:00] resizeImg done (Sharp), target size: 360x780, cost: 56ms
+[2026-01-29T11:50:17.153+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:17.203+08:00] resizeImg done (Sharp), target size: 360x780, cost: 50ms
+[2026-01-29T11:50:20.511+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:20.551+08:00] resizeImg done (Sharp), target size: 360x780, cost: 40ms
+[2026-01-29T11:50:26.862+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:26.899+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T11:50:28.432+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:28.469+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T11:50:31.967+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:32.001+08:00] resizeImg done (Sharp), target size: 360x780, cost: 34ms
+[2026-01-29T11:50:36.885+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:36.924+08:00] resizeImg done (Sharp), target size: 360x780, cost: 39ms
+[2026-01-29T11:50:44.116+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:44.154+08:00] resizeImg done (Sharp), target size: 360x780, cost: 38ms
+[2026-01-29T11:50:49.421+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:49.456+08:00] resizeImg done (Sharp), target size: 360x780, cost: 35ms
+[2026-01-29T11:50:53.861+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:53.897+08:00] resizeImg done (Sharp), target size: 360x780, cost: 36ms
+[2026-01-29T11:50:59.360+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:50:59.395+08:00] resizeImg done (Sharp), target size: 360x780, cost: 35ms
+[2026-01-29T11:51:03.205+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:51:03.242+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T11:51:09.653+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:51:09.690+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T11:51:13.325+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:51:13.361+08:00] resizeImg done (Sharp), target size: 360x780, cost: 36ms
+[2026-01-29T11:51:22.953+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:51:22.988+08:00] resizeImg done (Sharp), target size: 360x780, cost: 35ms
+[2026-01-29T11:51:26.333+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:51:26.368+08:00] resizeImg done (Sharp), target size: 360x780, cost: 35ms
+[2026-01-29T11:56:34.342+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:56:34.402+08:00] resizeImg done (Sharp), target size: 360x780, cost: 60ms
+[2026-01-29T11:56:40.403+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:56:40.460+08:00] resizeImg done (Sharp), target size: 360x780, cost: 57ms
+[2026-01-29T11:56:45.581+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:56:45.638+08:00] resizeImg done (Sharp), target size: 360x780, cost: 57ms
+[2026-01-29T11:56:47.607+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:56:47.644+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T11:56:51.305+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:56:51.342+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T11:56:55.510+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:56:55.546+08:00] resizeImg done (Sharp), target size: 360x780, cost: 36ms
+[2026-01-29T11:57:00.638+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:00.671+08:00] resizeImg done (Sharp), target size: 360x780, cost: 33ms
+[2026-01-29T11:57:03.786+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:03.819+08:00] resizeImg done (Sharp), target size: 360x780, cost: 34ms
+[2026-01-29T11:57:09.962+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:09.996+08:00] resizeImg done (Sharp), target size: 360x780, cost: 34ms
+[2026-01-29T11:57:13.149+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:13.185+08:00] resizeImg done (Sharp), target size: 360x780, cost: 36ms
+[2026-01-29T11:57:19.234+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:19.268+08:00] resizeImg done (Sharp), target size: 360x780, cost: 34ms
+[2026-01-29T11:57:22.568+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:22.604+08:00] resizeImg done (Sharp), target size: 360x780, cost: 36ms
+[2026-01-29T11:57:27.315+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:27.360+08:00] resizeImg done (Sharp), target size: 360x780, cost: 45ms
+[2026-01-29T11:57:32.108+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:32.144+08:00] resizeImg done (Sharp), target size: 360x780, cost: 36ms
+[2026-01-29T11:57:37.465+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:37.502+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T11:57:43.545+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:43.583+08:00] resizeImg done (Sharp), target size: 360x780, cost: 38ms
+[2026-01-29T11:57:47.577+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:47.619+08:00] resizeImg done (Sharp), target size: 360x780, cost: 42ms
+[2026-01-29T11:57:52.838+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:52.875+08:00] resizeImg done (Sharp), target size: 360x780, cost: 37ms
+[2026-01-29T11:57:56.842+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:57:56.877+08:00] resizeImg done (Sharp), target size: 360x780, cost: 35ms
+[2026-01-29T11:58:00.581+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:58:00.616+08:00] resizeImg done (Sharp), target size: 360x780, cost: 35ms
+[2026-01-29T11:58:05.838+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:58:05.872+08:00] resizeImg done (Sharp), target size: 360x780, cost: 34ms
+[2026-01-29T11:58:10.617+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:58:10.652+08:00] resizeImg done (Sharp), target size: 360x780, cost: 35ms
+[2026-01-29T11:58:14.378+08:00] resizeImg start, target size: 360x780
+[2026-01-29T11:58:14.413+08:00] resizeImg done (Sharp), target size: 360x780, cost: 35ms
